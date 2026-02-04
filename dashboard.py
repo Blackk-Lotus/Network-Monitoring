@@ -156,6 +156,6 @@ if __name__ == '__main__':
     print("Network Security Monitor Dashboard")
     print("By Aakash Gujja")
     print("=" * 70)
-    print("\nStarting dashboard on http://localhost:5000")
+    print("\nStarting dashboard on http://localhost:5001")
     print("Press CTRL+C to stop\n")
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    app.run(debug=True, host='0.0.0.0', port=5001)
